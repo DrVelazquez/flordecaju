@@ -56,6 +56,8 @@ footer{text-align:center;color:var(--mut);padding:24px;font-size:.9rem}
 .sos td:first-child{white-space:nowrap;width:1%}
 .sos a.num{display:inline-block;background:#d9381e;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;padding:4px 14px;border-radius:999px;min-width:64px;text-align:center}
 .beaches td:first-child{white-space:nowrap;font-weight:700}
+.pz td:first-child{white-space:nowrap}
+.pz td:last-child{width:1%;font-weight:700;font-size:1.2rem}
 </style>
 </head>
 <body id="top" data-lang="es">
@@ -73,6 +75,7 @@ footer{text-align:center;color:var(--mut);padding:24px;font-size:.9rem}
     <a href="#atardecer"><span class="es">Atardecer</span><span class="en">Sunset</span><span class="pt">Pôr do sol</span></a>
     <a href="#comer"><span class="es">Comer</span><span class="en">Eat</span><span class="pt">Comer</span></a>
     <a href="#noche"><span class="es">Noche</span><span class="en">Nightlife</span><span class="pt">Noite</span></a>
+    <a href="#ahora"><span class="es">Hoy en Pipa</span><span class="en">Today in Pipa</span><span class="pt">Hoje em Pipa</span></a>
     <a href="#emergencias"><span class="es">Emergencias</span><span class="en">Emergency</span><span class="pt">Emergências</span></a>
     <a class="no-pt" href="#practico"><span class="es">Práctico</span><span class="en">Practical</span></a>
     <a class="no-pt" href="#vivir"><span class="es">Vivir en Pipa</span><span class="en">Living in Pipa</span></a>
@@ -190,6 +193,7 @@ footer{text-align:center;color:var(--mut);padding:24px;font-size:.9rem}
     <div class="body">
       <div class="warn">⚠️ <span class="es"><b>Mirá la tabla de mareas antes de ir.</b> Sólo se puede ir y permanecer 2 horas antes y 2 horas después de la marea baja. Es clave: si te agarra la marea alta, el agua sube y tapa las rocas, y cruzar es muy peligroso. Cuando empieza a bajar la marea vas a ver a toda la gente yendo para allá.</span><span class="en"><b>Check the tide table before going.</b> You can only go and stay from 2 hours before to 2 hours after low tide. This is key: if high tide catches you, the water rises and covers the rocks, and crossing becomes very dangerous. When the tide starts going out you'll see everyone heading that way.</span><span class="pt"><b>Confira a tábua de marés antes de ir.</b> Só dá para ir e ficar de 2 horas antes a 2 horas depois da maré baixa. É fundamental: se a maré encher, a água sobe e cobre as pedras, e atravessar fica muito perigoso. Quando a maré começa a baixar você vai ver todo mundo indo para lá.</span></div>
       <a class="btn alt" href="https://tabuademares.com/br/rio-grande-do-norte/tibau-do-sul" target="_blank" rel="noopener"><span class="es">Ver tabla de mareas de Pipa</span><span class="en">See Pipa's tide table</span><span class="pt">Ver tábua de marés de Pipa</span></a>
+      <a class="btn" data-pz="/mares" href="#" target="_blank" rel="noopener">PipaZap: <span class="es">mareas de la semana</span><span class="en">this week's tides</span><span class="pt">marés da semana</span></a>
       <div class="es" style="margin-top:14px"><p>Es la gran estrella de Pipa: acá <b>se ven delfines todos los días</b>, muy cerca de la orilla. Hay algunas sombrillas y puestitos para comer algo, pero bastante menos que en Amor o Madeiro, así que conviene llevar agua y algo para picar.</p>
       <p>Queda <b>entre Praia do Centro y Praia do Madeiro</b>. No tiene acceso desde la calle. Sólo se llega caminando por la playa:</p>
       <ul><li>Desde <b>Praia do Centro</b>, caminando hacia el norte (con el mar a tu derecha).</li><li>Desde <b>Praia do Madeiro</b>, caminando hacia el sur (con el mar a tu izquierda).</li></ul>
@@ -336,6 +340,30 @@ footer{text-align:center;color:var(--mut);padding:24px;font-size:.9rem}
   </div>
 </section>
 
+<!-- ============ QUÉ ESTÁ PASANDO (PipaZap) ============ -->
+<section class="s" id="ahora">
+  <h2><span class="n"></span><span class="es">Qué está pasando en Pipa</span><span class="en">What's happening in Pipa</span><span class="pt">O que está rolando em Pipa</span></h2>
+  <p class="lead"><span class="es">Lo que cambia día a día (mareas, eventos, clima, transporte) lo ves en vivo en PipaZap, una guía local gratis y sin app.</span><span class="en">What changes day to day (tides, events, weather, transport) you can check live on PipaZap, a free local guide with no app.</span><span class="pt">O que muda dia a dia (marés, eventos, clima, transporte) você vê ao vivo no PipaZap, um guia local gratuito e sem app.</span></p>
+  <div class="card">
+    <p class="es"><b>PipaZap</b> es un servicio hecho por gente de Pipa. Escribís por WhatsApp y te responden al instante, en español, inglés o portugués. Es gratis, sin registro.</p>
+    <p class="en"><b>PipaZap</b> is a service made by Pipa locals. Message them on WhatsApp and get an instant answer in Spanish, English or Portuguese. Free, no sign-up.</p>
+    <p class="pt"><b>PipaZap</b> é um serviço feito por gente de Pipa. Mande mensagem pelo WhatsApp e receba resposta na hora, em espanhol, inglês ou português. Grátis, sem cadastro.</p>
+    <a class="btn alt" data-pz="" href="#" target="_blank" rel="noopener"><span class="es">Abrir PipaZap</span><span class="en">Open PipaZap</span><span class="pt">Abrir PipaZap</span></a>
+    <a class="btn" href="https://wa.me/5584959266444?text=%C2%A1Hola%2C%20PipaZap!%20%F0%9F%91%8B" target="_blank" rel="noopener"><span class="es">Escribirles por WhatsApp</span><span class="en">Message them on WhatsApp</span><span class="pt">Falar no WhatsApp</span></a>
+  </div>
+  <div class="card">
+    <table class="pz">
+      <tr><td>🌊 <b><span class="es">Mareas</span><span class="en">Tides</span><span class="pt">Marés</span></b></td><td><span class="es">Horarios de la semana. Clave para Baía dos Golfinhos.</span><span class="en">This week's times. Key for Baía dos Golfinhos.</span><span class="pt">Horários da semana. Essencial para a Baía dos Golfinhos.</span></td><td><a data-pz="/mares" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+      <tr><td>🎶 <b><span class="es">Eventos</span><span class="en">Events</span><span class="pt">Eventos</span></b></td><td><span class="es">Música y planes del pueblo, cambia cada día.</span><span class="en">Music and plans around town, changes daily.</span><span class="pt">Música e programação da vila, muda todo dia.</span></td><td><a data-pz="/eventos" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+      <tr><td>⛅ <b><span class="es">Clima</span><span class="en">Weather</span><span class="pt">Clima</span></b></td><td><span class="es">Sol, viento y pronóstico.</span><span class="en">Sun, wind and forecast.</span><span class="pt">Sol, vento e previsão.</span></td><td><a data-pz="/clima" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+      <tr><td>🧭 <b><span class="es">Itinerarios</span><span class="en">Itineraries</span><span class="pt">Roteiros</span></b></td><td><span class="es">Rutas para conocer Pipa.</span><span class="en">Routes to get to know Pipa.</span><span class="pt">Roteiros para conhecer Pipa.</span></td><td><a data-pz="/roteiros" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+      <tr><td>🍽️ <b><span class="es">Comer y comprar</span><span class="en">Eat and shop</span><span class="pt">Comer e comprar</span></b></td><td><span class="es">Desayuno, almuerzo, cena y comida de madrugada.</span><span class="en">Breakfast, lunch, dinner and late-night food.</span><span class="pt">Café da manhã, almoço, jantar e comida de madrugada.</span></td><td><a data-pz="/negocios" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+      <tr><td>🛵 <b>Mototaxi</b></td><td><span class="es">Pedís una vez y avisan a todos los mototaxistas. Gratis, 24 h.</span><span class="en">Ask once and every mototaxi driver gets notified. Free, 24 h.</span><span class="pt">Você pede uma vez e todos os mototaxistas são avisados. Grátis, 24 h.</span></td><td><a data-pz="/mototaxi" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+      <tr><td>🚕 <b><span class="es">Taxi y transfers</span><span class="en">Taxi and transfers</span><span class="pt">Táxi e transfers</span></b></td><td><span class="es">Aeropuerto, paseos y viajes.</span><span class="en">Airport, tours and trips.</span><span class="pt">Aeroporto, passeios e viagens.</span></td><td><a data-pz="/transfers" href="#" target="_blank" rel="noopener" aria-label="PipaZap">→</a></td></tr>
+    </table>
+  </div>
+</section>
+
 <!-- ============ 7. EMERGENCIAS ============ -->
 <section class="s" id="emergencias">
   <h2><span class="n"></span><span class="es">Números de emergencia</span><span class="en">Emergency numbers</span><span class="pt">Números de emergência</span></h2>
@@ -433,6 +461,7 @@ footer{text-align:center;color:var(--mut);padding:24px;font-size:.9rem}
 const WA="558498297312";
 const WA_TEXT={es:"¡Hola! Quiero alojarme en la Pousada Flor de Caju. ¿Me pasan disponibilidad?",en:"Hi! I'd like to stay at Pousada Flor de Caju. Could you share availability?",pt:"Olá! Gostaria de me hospedar na Pousada Flor de Caju. Podem me passar a disponibilidade?"};
 const TITLES={es:"Guía de Pipa — Pousada Flor de Caju",en:"Pipa guide — Pousada Flor de Caju",pt:"Guia de Pipa — Pousada Flor de Caju"};
+const PZ={es:"/es",en:"/en",pt:""};
 function setLang(l){
   if(!WA_TEXT[l]) l="es";
   document.body.dataset.lang=l;
@@ -440,6 +469,7 @@ function setLang(l){
   document.title=TITLES[l];
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-current",b.dataset.lang===l));
   document.querySelectorAll(".wa-link").forEach(a=>a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(WA_TEXT[l]));
+  document.querySelectorAll("[data-pz]").forEach(a=>a.href="https://pipazap.com"+PZ[l]+a.dataset.pz);
   try{localStorage.setItem("lang",l)}catch(e){}
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
